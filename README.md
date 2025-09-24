@@ -80,7 +80,7 @@ feature_scaling/
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/your-username/feature_scaling.git
+git clone https://github.com/Igwe-Ugo/feature_scaling.git
 cd feature_scaling
 ```
 
@@ -109,6 +109,6 @@ python feature_scaling.ipynb
 
 ## ✍️ Author
 
-Developed by **[Your Name](https://github.com/your-username)** as part of my journey to master **Machine Learning fundamentals by building concepts from scratch**.
+Developed by **[Igwe Ugochukwu Edwin](https://github.com/Igwe-Ugo)** as part of my journey to master **Machine Learning fundamentals by building concepts from scratch**.
 
 ---
