@@ -93,7 +93,7 @@ pip install numpy matplotlib pandas
 3. Run the script:
 
 ```bash
-python feature_scaling.ipynb
+jupyter notebook feature_scaling.ipynb
 ```
 
 ---
